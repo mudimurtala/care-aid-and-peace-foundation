@@ -3,7 +3,7 @@ import logoFull from '../../assets/icons/logo-full.png'
 
 function Footer() {
   return (
-    <footer className="bg-teal-night text-paper">
+    <footer className="bg-ink-deep text-paper">
       <div className="max-w-6xl mx-auto px-6 py-14 grid gap-10 md:grid-cols-3">
         <div>
           <img src={logoFull} alt="Care Aid And Peace Foundation" className="h-32 w-auto mb-4" />
@@ -29,7 +29,7 @@ function Footer() {
             Contact
           </h3>
           <ul className="space-y-2 text-sm text-paper/70">
-            <li>Abuja, Nigeria</li>
+            <li>Katsina, Nigeria</li>
             <li>info@careaidandpeace.org</li>
           </ul>
         </div>
