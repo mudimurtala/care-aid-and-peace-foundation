@@ -1,75 +1,57 @@
-# React + TypeScript + Vite
+# Care Aid And Peace Foundation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official website for Care Aid And Peace Foundation, a humanitarian nonprofit working across rural communities in Nigeria. The foundation focuses on hygiene and sanitation, clean water access, community outreach, and grassroots sensitization efforts that help rural populations stay informed, healthy, and supported.
 
-Currently, two official plugins are available:
+This site was rebuilt from scratch to give the foundation a credible, modern online presence they can share with partners and funders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Foundation
 
-## React Compiler
+Care Aid And Peace Foundation works directly within underserved rural communities, providing hygiene education, sanitation support, and outreach programs designed to raise awareness around health and wellbeing. The organization partners with local communities to identify needs on the ground and respond with practical, sustained support rather than one time interventions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+Built with a modern frontend stack chosen for performance and a polished, animated user experience.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React with TypeScript
+- Vite as the build tool
+- Tailwind CSS for styling
+- Framer Motion for animation and scroll reveals
+- Lenis for smooth scrolling
+- React Router for page navigation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Clone the repository and install dependencies.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/ibnmuhyideen/care-aid-and-peace-foundation.git
+cd care-aid-and-peace-foundation
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Start the local development server.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+npm run dev
+```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+The site will be available at `http://localhost:5173`.
+
+## Project Structure
 
 ```
+src/
+├── components/
+│   ├── layout/       Navbar, Footer, and the shared page Layout
+│   ├── ui/            Reusable building blocks like buttons and cards
+│   └── sections/     Larger page sections such as the Hero
+├── pages/            One file per route (Home, About, Projects, and so on)
+├── data/               Placeholder and real content, kept separate from components
+├── hooks/            Custom hooks including smooth scroll setup
+├── lib/                 Shared motion and animation configuration
+└── types/             Shared TypeScript types
+```
+
+## Status
+
+Actively in development. Core pages and sections are being built out incrementally, with placeholder content and images in place until the foundation provides final materials.
