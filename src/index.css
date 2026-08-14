@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal: #0096B1;
+  --color-teal-deep: #00707F;
+  --color-teal-night: #062B31;
+  --color-rust: #BE632D;
+  --color-apricot: #FFBF73;
+  --color-ink: #1A2421;
+  --color-paper: #FAF8F4;
+  --color-paper-dim: #F0ECE3;
+  --font-display: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
